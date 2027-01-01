@@ -17,7 +17,11 @@ const port = process.env.PORT || 3000;
 
 app.use(
   cors({
-    origin: ["http://localhost:5173", "http://localhost:5174"],
+    origin: [
+      "http://localhost:5173",
+      "http://localhost:5174",
+      "https://devflow-ai-frontend-4bpn.onrender.com",
+    ],
   }),
 );
 
@@ -40,7 +44,7 @@ const startServer = async () => {
     await connectDB();
 
     app.listen(port, () => {
-      console.log(`Server is running on http://localhost:${port}`);
+      console.log(`Server is running on port ${port}`);
     });
   } catch (error) {
     console.error("Server not started because MongoDB connection failed");
