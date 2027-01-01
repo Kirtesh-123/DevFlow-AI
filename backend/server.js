@@ -21,7 +21,7 @@ app.use(
     origin: [
       "http://localhost:5173",
       "http://localhost:5174",
-      "https://devflow-ai-frontend-4bpn.onrender.com",
+      "https://devflow-ai-1-frontend.onrender.com",
     ],
   }),
 );
