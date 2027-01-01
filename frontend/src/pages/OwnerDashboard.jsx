@@ -38,21 +38,13 @@ function OwnerDashboard() {
   const overview = dashboardData?.overview;
 
   const stats = [
-    {
-      title: "Total Users",
-      value: overview?.totalUsers ?? 0,
-      icon: "👥",
-    },
+    { title: "Total Users", value: overview?.totalUsers ?? 0, icon: "👥" },
     {
       title: "Total Projects",
       value: overview?.totalProjects ?? 0,
       icon: "📁",
     },
-    {
-      title: "Total Tasks",
-      value: overview?.totalTasks ?? 0,
-      icon: "📋",
-    },
+    { title: "Total Tasks", value: overview?.totalTasks ?? 0, icon: "📋" },
     {
       title: "Completed Tasks",
       value: overview?.completedTasks ?? 0,
@@ -61,14 +53,14 @@ function OwnerDashboard() {
   ];
 
   return (
-    <div className="min-h-screen bg-[#17120f] text-white">
+    <div className="min-h-screen bg-[#17120f] text-white lg:flex">
       <OwnerSidebar
         isOpen={sidebarOpen}
         onClose={() => setSidebarOpen(false)}
         onLogout={ownerLogout}
       />
 
-      <div className="lg:pl-72">
+      <div className="min-w-0 flex-1">
         {/* Header */}
         <header className="sticky top-0 z-30 flex items-center justify-between border-b border-[#493522] bg-[#211912]/95 px-5 py-4 backdrop-blur md:px-8">
           <div className="flex items-center gap-4">
@@ -107,11 +99,9 @@ function OwnerDashboard() {
             <p className="text-sm font-semibold tracking-widest text-amber-500">
               SYSTEM OVERVIEW
             </p>
-
             <h2 className="mt-2 text-2xl font-bold md:text-3xl">
               Welcome to Owner Portal
             </h2>
-
             <p className="mt-2 text-sm text-gray-400">
               Monitor users, projects and platform activity from one place.
             </p>
@@ -140,7 +130,6 @@ function OwnerDashboard() {
                   >
                     <div className="flex items-center justify-between">
                       <p className="text-sm text-gray-400">{stat.title}</p>
-
                       <span className="text-2xl text-amber-400">
                         {stat.icon}
                       </span>

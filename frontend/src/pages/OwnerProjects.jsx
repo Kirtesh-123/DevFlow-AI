@@ -43,14 +43,14 @@ function OwnerProjects() {
   });
 
   return (
-    <div className="min-h-screen bg-[#17120f] text-white">
+    <div className="min-h-screen bg-[#17120f] text-white lg:flex">
       <OwnerSidebar
         isOpen={sidebarOpen}
         onClose={() => setSidebarOpen(false)}
         onLogout={ownerLogout}
       />
 
-      <div className="lg:pl-72">
+      <div className="min-w-0 flex-1">
         {/* Header */}
         <header className="flex items-center justify-between border-b border-[#493522] bg-[#211912] px-5 py-5 md:px-8">
           <div className="flex items-center gap-4">

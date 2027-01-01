@@ -6,7 +6,7 @@ import { useAuth } from "../context/AuthContext";
 import Sidebar from "../components/dashboard/Sidebar";
 import Header from "../components/dashboard/Header";
 
-const API_URL = "/api";
+const API_URL = "https://devflow-ai-6oe8.onrender.com/api";
 
 function Team() {
   const navigate = useNavigate();

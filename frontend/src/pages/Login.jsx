@@ -90,6 +90,19 @@ function Login() {
             Create Account
           </Link>
         </p>
+
+        <div className="mt-6 border-t border-gray-100 pt-5 text-center">
+          <p className="text-sm text-gray-500">
+            Are you the platform administrator?
+          </p>
+
+          <Link
+            to="/owner-login"
+            className="mt-2 inline-block text-sm font-semibold text-brand hover:underline"
+          >
+            Login to Owner Portal →
+          </Link>
+        </div>
       </div>
     </div>
   );

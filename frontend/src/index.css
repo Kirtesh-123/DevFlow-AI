@@ -1,3 +1,4 @@
+
 @import "tailwindcss";
 
 @theme {
@@ -10,10 +11,52 @@
   box-sizing: border-box;
 }
 
-body {
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
   margin: 0;
+  padding: 0;
+}
+
+html {
+  background-color: #faf9f6;
+}
+
+body {
+  min-height: 100vh;
   font-family: Arial, sans-serif;
   background-color: #faf9f6;
   color: #171717;
+  overflow-x: hidden;
 }
- 
+
+/* Remove unwanted default spacing */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin-top: 0;
+}
+
+/* Pointer for clickable elements */
+button,
+a,
+[role="button"],
+input[type="submit"],
+input[type="button"],
+select,
+summary {
+  cursor: pointer;
+}
+
+/* Disabled elements */
+button:disabled,
+input:disabled,
+select:disabled {
+  cursor: not-allowed;
+}

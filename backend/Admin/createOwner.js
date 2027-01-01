@@ -1,8 +1,12 @@
 const mongoose = require("mongoose");
+const dns = require("dns");
 const bcrypt = require("bcryptjs");
 const User = require("../models/User");
 const connectDB = require("../config/db");
 require("dotenv").config();
+
+// USE GOOGLE DNS
+dns.setServers(["8.8.8.8", "8.8.4.4"]);
 
 // CREATE OR UPDATE OWNER
 const createOwner = async () => {
