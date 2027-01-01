@@ -11,6 +11,7 @@ const projectRouter = require("./routes/project.routes");
 const taskRouter = require("./routes/task.routes");
 const analyticsRouter = require("./routes/analytics.routes");
 const aiProjectorRouter = require("./routes/ai.projector.routes");
+const ownerRouter = require("./routes/owner.routes");
 
 const app = express();
 const port = process.env.PORT || 3000;
@@ -38,6 +39,7 @@ app.use("/api/projects", projectRouter);
 app.use("/api/tasks", taskRouter);
 app.use("/api/analytics", analyticsRouter);
 app.use("/api/ai-projector", aiProjectorRouter);
+app.use("/api/owner", ownerRouter);
 
 const startServer = async () => {
   try {
