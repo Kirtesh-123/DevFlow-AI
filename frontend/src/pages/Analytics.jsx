@@ -22,7 +22,7 @@ import { useAuth } from "../context/AuthContext";
 import Sidebar from "../components/dashboard/Sidebar";
 import Header from "../components/dashboard/Header";
 
-const API_URL = "http://localhost:3000/api";
+const API_URL = "https://devflow-ai-6oe8.onrender.com/api";
 
 const COLORS = {
   green: "#16834A",

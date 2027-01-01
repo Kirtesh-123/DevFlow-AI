@@ -34,8 +34,8 @@ function Dashboard() {
         };
 
         const [projectRes, taskRes] = await Promise.all([
-          axios.get("http://localhost:3000/api/projects", config),
-          axios.get("http://localhost:3000/api/tasks", config),
+          axios.get("https://devflow-ai-6oe8.onrender.com/api/projects", config),
+          axios.get("https://devflow-ai-6oe8.onrender.com/api/tasks", config),
         ]);
 
         const projectData = projectRes.data.projects || [];

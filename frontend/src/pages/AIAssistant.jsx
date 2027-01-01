@@ -5,7 +5,7 @@ import Sidebar from "../components/dashboard/Sidebar";
 import Header from "../components/dashboard/Header";
 import { useAuth } from "../context/AuthContext";
 
-const API_URL = "http://localhost:3000/api";
+const API_URL = "https://devflow-ai-6oe8.onrender.com/api";
 
 const domains = [
   "Web Development",

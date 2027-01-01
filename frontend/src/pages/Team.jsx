@@ -6,7 +6,7 @@ import { useAuth } from "../context/AuthContext";
 import Sidebar from "../components/dashboard/Sidebar";
 import Header from "../components/dashboard/Header";
 
-const API_URL = "http://localhost:3000/api";
+const API_URL = "/api";
 
 function Team() {
   const navigate = useNavigate();
